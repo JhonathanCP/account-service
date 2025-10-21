@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: account-service
+  #config:
+    #import: configserver:http://bankconfigserver:8989
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: account
+
+server:
+  port: 8082
+  error:
+    include-message: always
