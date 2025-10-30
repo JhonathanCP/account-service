@@ -206,7 +206,7 @@
 				<version>0.8.11</version>
 				<configuration>
 					<includes>
-						<include>com/jcentti/account/service/impl/*</include>
+						<include>com/jcentti/account/application/service/impl/*</include>
 					</includes>
 				</configuration>
 				<executions>
